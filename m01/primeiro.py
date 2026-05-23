@@ -1,0 +1,10 @@
+
+print('Ola, cybersec!')
+print('Meu primeiro script rodou.')
+print ('6 milhoes em 4 anos!')
+print('acho muito dificil, aconta nao bate.')
+print ('teste feijoada da boa ')
+print ('n faco ideia doq e isso mas tmj')
+print ('aquajj')
+print ('o brabo mora em campinas')
+print ('sonegar imposto')
